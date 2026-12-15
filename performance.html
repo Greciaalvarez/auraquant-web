@@ -411,7 +411,7 @@
             october: {
                 title: "EQUITY CURVE — MULTI-ASSET REGIME CALIBRATION",
                 startBalance: "START BALANCE = $25,339.35 USD",
-                kpis: { return: "-3.51%", pf: "0.24", sharpe: "0.52", drawdown: "-4.63%", winrate: "16.7%" },
+                kpis: { return: "-3.51%", pf: "0.24", sharpe: "N/A", drawdown: "-4.63%", winrate: "16.7%" },
                 stats: { holding: "19.08 hrs", trades: "6 trades (6 active days)", engine: "Peter Agent AI + Hurst Filter" },
                 labels: ['Start', 'Oct 08', 'Oct 14', 'Oct 16', 'Oct 19', 'Oct 22', 'Oct 29'],
                 data: [25339.35, 25078.72, 24830.15, 24586.38, 24393.46, 24165.88, 24449.97],
@@ -436,9 +436,9 @@
                 }
             },
             november: {
-                title: "EQUITY CURVE — DRAWDOWN COMPRESSION & GOLD ALPHA RETENTION",
+                title: "EQUITY CURVE — R:R ASYMMETRY DIAGNOSTIC & RISK CONTAINMENT",
                 startBalance: "START BALANCE = $24,449.97 USD",
-                kpis: { return: "-1.58%", pf: "0.44", sharpe: "0.85", drawdown: "-1.88%", winrate: "50.0%" },
+                kpis: { return: "-1.58%", pf: "0.44", sharpe: "N/A", drawdown: "-1.88%", winrate: "50.0%" },
                 stats: { holding: "61.01 hrs", trades: "6 trades (4 active days)", engine: "AuraQuant Core + AWS Sentinel" },
                 labels: ['Start', 'Nov 16', 'Nov 17 (1)', 'Nov 17 (2)', 'Nov 19', 'Nov 27 (1)', 'Nov 27 (2)'],
                 data: [24449.97, 24238.77, 23990.81, 24094.61, 24295.24, 24297.61, 24063.66],
@@ -451,15 +451,15 @@
                     { name: "US500.sim", buyPnL: "-$247.96", sellPnL: "-$233.95", totalPnL: "-$481.91", positive: false }
                 ],
                 defense: {
-                    badge: "-56.5% DRAWDOWN REDUCTION",
-                    badgeClass: "bg-cyanAccent/10 text-cyanAccent border border-cyanAccent/30",
-                    subtext: "50% WIN RATE // XAUUSD POSITIVE",
-                    col1Title: "Monthly Loss Cut by Half",
-                    col1Desc: "Net drawdown compressed from -$889.38 in October to -$386.31 (-1.58%) with a 50.0% win rate.",
-                    col2Title: "Two-Week Macro Standby",
-                    col2Desc: "System remained flat during early-November U.S. election and FOMC volatility windows.",
-                    col3Title: "XAUUSD Positive Divergence",
-                    col3Desc: "Gold execution generated +$203.00 net profit, buffering index volatility across US500 and US100."
+                    badge: "R:R ASYMMETRY IDENTIFIED // DD -1.88%",
+                    badgeClass: "bg-yellow-500/10 text-yellow-400 border border-yellow-500/30",
+                    subtext: "DIAGNOSTIC PHASE // RISK CAPPED",
+                    col1Title: "Payoff Ratio Compression",
+                    col1Desc: "Despite a 50.0% win rate, average loss (-$231.04) exceeded average win (+$102.27) on equity index stops.",
+                    col2Title: "Hard Drawdown Ceiling",
+                    col2Desc: "Position sizing and macro standbys contained peak-to-trough loss to -1.88% (-$386.31 net).",
+                    col3Title: "Post-Month R:R Recalibration",
+                    col3Desc: "Triggered structural review to widen Reward-to-Risk targets and isolate XAUUSD (+$203.00) from index drag."
                 }
             }
         };
