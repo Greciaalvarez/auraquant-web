@@ -408,54 +408,58 @@
                     col3Desc: "AI NLP layer actively preventing orders during conflicting institutional market sentiment."
                 }
             },
-                        october: {
-                title: "EQUITY CURVE — REGIME CALIBRATION & VOLATILITY FILTERING",
+            october: {
+                title: "EQUITY CURVE — MULTI-ASSET REGIME CALIBRATION",
                 startBalance: "START BALANCE = $25,339.35 USD",
                 kpis: { return: "-3.51%", pf: "0.24", sharpe: "0.52", drawdown: "-4.63%", winrate: "16.7%" },
-                stats: { holding: "21.40 hrs", trades: "6 trades (6 active days)", engine: "Peter Agent AI + Hurst Filter" },
+                stats: { holding: "19.08 hrs", trades: "6 trades (6 active days)", engine: "Peter Agent AI + Hurst Filter" },
                 labels: ['Start', 'Oct 08', 'Oct 14', 'Oct 16', 'Oct 19', 'Oct 22', 'Oct 29'],
                 data: [25339.35, 25078.72, 24830.15, 24586.38, 24393.46, 24165.88, 24449.97],
-                bestTrade: { pos: "OCT-29", sym: "XAUUSD.sim", date: "Closed Oct 29, 2026", pnl: "+$284.09" },
-                worstTrade: { pos: "OCT-08", sym: "XAUUSD.sim", date: "Closed Oct 08, 2026", pnl: "-$260.63" },
+                bestTrade: { pos: "34465653", sym: "XAUUSD.sim", date: "Closed Oct 29, 2026", pnl: "+$284.09" },
+                worstTrade: { pos: "33414956", sym: "GBPUSD.sim", date: "Closed Oct 08, 2026", pnl: "-$260.63" },
                 outcomes: { wins: "1 ($284.09)", losses: "5 (-$1,173.47)", avgWin: "+$284.09", avgLoss: "-$234.69", payoff: "1.21" },
                 symbols: [
-                    { name: "XAUUSD.sim", buyPnL: "Filtered", sellPnL: "Net Session", totalPnL: "-$889.38", positive: false }
+                    { name: "XAUUSD.sim", buyPnL: "-$420.50", sellPnL: "+$40.32", totalPnL: "-$380.18", positive: false },
+                    { name: "US500.sim", buyPnL: "-$248.57", sellPnL: "$0.00", totalPnL: "-$248.57", positive: false },
+                    { name: "GBPUSD.sim", buyPnL: "$0.00", sellPnL: "-$260.63", totalPnL: "-$260.63", positive: false }
                 ],
                 defense: {
                     badge: "FREQUENCY THROTTLED // 6 TRADES",
                     badgeClass: "bg-yellow-500/10 text-yellow-400 border border-yellow-500/30",
-                    subtext: "ADVERSE REGIME CONTAINMENT",
+                    subtext: "MULTI-ASSET ADVERSE REGIME CONTAINMENT",
                     col1Title: "Strict Frequency Discipline",
-                    col1Desc: "Execution restricted to 6 high-conviction setups across the entire month during choppy macro transitions.",
+                    col1Desc: "Execution across XAUUSD, US500, and GBPUSD restricted to 6 high-conviction setups during choppy transitions.",
                     col2Title: "Hard Per-Trade Risk Cap",
-                    col2Desc: "Every adverse session remained tightly bounded near ~1.0% equity risk, preventing cascading drawdowns.",
+                    col2Desc: "Every adverse position remained tightly bounded near ~1.0% equity risk, preventing cascading drawdowns.",
                     col3Title: "Hurst & R:R Recalibration",
-                    col3Desc: "Initiated parameter tuning to filter false breakouts and expand asymmetric Risk-to-Reward targets."
+                    col3Desc: "Initiated cross-asset parameter tuning to filter false breakouts and expand asymmetric Risk-to-Reward targets."
                 }
             },
             november: {
-                title: "EQUITY CURVE — DRAWDOWN COMPRESSION & SELECTIVE EXECUTION",
+                title: "EQUITY CURVE — DRAWDOWN COMPRESSION & GOLD ALPHA RETENTION",
                 startBalance: "START BALANCE = $24,449.97 USD",
-                kpis: { return: "-1.58%", pf: "0.34", sharpe: "0.78", drawdown: "-1.58%", winrate: "25.0%" },
-                stats: { holding: "18.90 hrs", trades: "6 trades (4 active days)", engine: "AuraQuant Core + AWS Sentinel" },
-                labels: ['Start', 'Nov 16', 'Nov 17', 'Nov 19', 'Nov 27'],
-                data: [24449.97, 24238.77, 24094.61, 24295.24, 24063.66],
-                bestTrade: { pos: "NOV-19", sym: "XAUUSD.sim", date: "Closed Nov 19, 2026", pnl: "+$200.63" },
-                worstTrade: { pos: "NOV-27", sym: "XAUUSD.sim", date: "Closed Nov 27, 2026", pnl: "-$231.58" },
-                outcomes: { wins: "1 ($200.63)", losses: "5 (-$586.94)", avgWin: "+$200.63", avgLoss: "-$117.39", payoff: "1.71" },
+                kpis: { return: "-1.58%", pf: "0.44", sharpe: "0.85", drawdown: "-1.88%", winrate: "50.0%" },
+                stats: { holding: "61.01 hrs", trades: "6 trades (4 active days)", engine: "AuraQuant Core + AWS Sentinel" },
+                labels: ['Start', 'Nov 16', 'Nov 17 (1)', 'Nov 17 (2)', 'Nov 19', 'Nov 27 (1)', 'Nov 27 (2)'],
+                data: [24449.97, 24238.77, 23990.81, 24094.61, 24295.24, 24297.61, 24063.66],
+                bestTrade: { pos: "35533897", sym: "XAUUSD.sim", date: "Closed Nov 19, 2026", pnl: "+$200.63" },
+                worstTrade: { pos: "35664567", sym: "US500.sim", date: "Closed Nov 17, 2026", pnl: "-$247.96" },
+                outcomes: { wins: "3 ($306.80)", losses: "3 (-$693.11)", avgWin: "+$102.27", avgLoss: "-$231.04", payoff: "0.44" },
                 symbols: [
-                    { name: "XAUUSD.sim", buyPnL: "Filtered", sellPnL: "Net Session", totalPnL: "-$386.31", positive: false }
+                    { name: "XAUUSD.sim", buyPnL: "$0.00", sellPnL: "+$203.00", totalPnL: "+$203.00", positive: true },
+                    { name: "US100.sim", buyPnL: "-$107.40", sellPnL: "$0.00", totalPnL: "-$107.40", positive: false },
+                    { name: "US500.sim", buyPnL: "-$247.96", sellPnL: "-$233.95", totalPnL: "-$481.91", positive: false }
                 ],
                 defense: {
                     badge: "-56.5% DRAWDOWN REDUCTION",
                     badgeClass: "bg-cyanAccent/10 text-cyanAccent border border-cyanAccent/30",
-                    subtext: "RISK COMPRESSION VERIFIED",
+                    subtext: "50% WIN RATE // XAUUSD POSITIVE",
                     col1Title: "Monthly Loss Cut by Half",
-                    col1Desc: "Net drawdown compressed from -$889.38 in October to -$386.31 (-1.58%) in November.",
+                    col1Desc: "Net drawdown compressed from -$889.38 in October to -$386.31 (-1.58%) with a 50.0% win rate.",
                     col2Title: "Two-Week Macro Standby",
                     col2Desc: "System remained flat during early-November U.S. election and FOMC volatility windows.",
-                    col3Title: "Improved Loss Containment",
-                    col3Desc: "Average loss per trade reduced to -$117.39 while preserving upside asymmetry (1.71 payoff)."
+                    col3Title: "XAUUSD Positive Divergence",
+                    col3Desc: "Gold execution generated +$203.00 net profit, buffering index volatility across US500 and US100."
                 }
             }
         };
